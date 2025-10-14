@@ -1,2 +1,3 @@
-# Rebel
-Good in wifi hack 
+# wifi hacking tools 
+#sudo apt update
+
